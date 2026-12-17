@@ -12,7 +12,8 @@ Creators who fork this repository are encouraged to extract and adapt templates 
 ├── DISCLOSURE_TEMPLATES/
 │   ├── 01_backend_optimization.md    <-- For teams using LLMs (Claude) for code/data tables
 │   ├── 02_algorithmic_uncanny.md     <-- For surreal horror utilizing noise/distortion artifacts
-│   └── 03_asset_purity_statement.md  <-- For protecting hand-crafted art against false hunts
+│   ├── 03_asset_purity_statement.md  <-- For protecting hand-crafted art against false hunts
+│   └── 04_runtime_inference_utility.md  <-- For games/mods using live LLM APIs (e.g., Groq)
 ├── COMMUNITY_POLICIES/
 │   ├── steam_hub_rules.md            <-- Deflective rules for Steam Discussion Forums
 │   └── discord_etiquette.md          <-- Guardrails to prevent mob radicalization in chat
